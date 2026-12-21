@@ -3,7 +3,7 @@
   <h1>NJE — NoJobEngine</h1>
   <p><strong>A native C++ engine for building, training and inspecting game AI.</strong></p>
   <p>
-    <img alt="Stage: Public Alpha" src="https://img.shields.io/badge/stage-Alpha_0.2-60a5fa?style=flat-square">
+    <img alt="Stage: Public Alpha" src="https://img.shields.io/badge/stage-Alpha_0.3-60a5fa?style=flat-square">
     <img alt="Platform: Windows x64" src="https://img.shields.io/badge/platform-Windows_x64-38bdf8?style=flat-square">
     <img alt="Language: C++20" src="https://img.shields.io/badge/C%2B%2B-20-a78bfa?style=flat-square">
   </p>
@@ -24,28 +24,20 @@ scene runs.
 | **Learning evaluation** | Held-out scenarios, comparison with random actions and CSV reports |
 | **AI Debugger** | Observations, selected actions, Q-values and neural activations |
 | **Navigation and behavior** | NavMesh navigation, visual Behavior Trees and agent Blackboards |
-| **Live examples** | Nine scenes including parallel tracking, team racing and adaptive courses |
+| **Live examples** | 19 scenes including infiltration, tactical combat and sector battles |
 
-## What's new in Alpha 0.2
+## What's new in Alpha 0.3
 
-This Windows build brings engine **v2.4** to the public Alpha channel. It includes the three new demos and their trained models.
+Engine **v2.12** adds animated humanoids, hybrid AI, squad coordination and a Visual AI Editor for inspecting decisions during Play. Project scripts define combat and scoring. Watch Nova respond to an alarm, coordinate a squad and explore a 5v5 firefight. In the sector battle, adjust the population to simulate up to 500 humanoids.
 
-| Examples menu | What to try |
-| --- | --- |
-| **RL parallel training** | Watch eight agents use a shared tracking policy. In Reinforcement Learning, select Benchmark to compare one worker with several workers. |
-| **RL team race** | Watch two pairs compete to reach their pads together. Train one policy for self-play, one per team or one per agent. |
-| **RL curriculum learning** | Train on four difficulty levels with moving gates and targets. Compare generations or resume a saved checkpoint. |
+[Watch the demo](https://nil0s.github.io/#nojobengine-alpha-03) · [Release notes and SHA-256](https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.3.html) · [Previous release](https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.2)
 
-[Release notes](https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.2.html) · [Previous Alpha](https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.1)
+## Install and try Alpha 0.3
 
-## Alpha 0.2 — install and try it
-
-1. Open [Alpha 0.2](https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.2) and download **NJE_Alpha_0.2_Setup.exe** from the Alpha release assets.
-2. Run the installer. It installs for your Windows account; administrator access is not required.
-3. Launch **NJE** from the Start Menu. An untitled scene opens with a primary camera, two lights, grid and camera/light gizmos. Use **File → New Scene / Ctrl+N** to start another scene; the first save asks for a filename.
-4. Choose **Examples → RL curriculum learning** and press **Play**. Compare the orange baseline and the trained blue runner on identical courses.
-5. Open **AI → AI Debugger** to inspect the agent. Use **Examples** to explore the other scenes.
-6. Open **AI → Reinforcement Learning → Open Training Window** to start an independent training run.
+1. Download the [Windows installer](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.3/NJE_Alpha_0.3_Setup.exe) or extract the [portable ZIP](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.3/NJE_Alpha_0.3_Windows_x64.zip) and run NJE.exe.
+2. Open **Examples → Squad AI - Interception** and **AI → Visual AI Editor**.
+3. Select Nova and press **Play** with the Scout profile. Stop, switch to Sentinel and compare how she reacts to the alarm.
+4. Try **Tactical Combat - 5 vs 5** or **AI Director - Sector Battle**.
 
 > **Requirements:** Windows 10/11 x64 and a graphics driver supporting OpenGL 4.6.
 > Running the supplied examples does not require Visual Studio, CMake or Python.
