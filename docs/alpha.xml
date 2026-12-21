@@ -1,17 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-<channel>
-<title>NJE Alpha updates</title>
-<link>https://nil0s.github.io/NJE-Releases/</link>
-<description>Signed NJE Alpha releases</description>
-<language>en</language>
-<item>
-<title>NJE Alpha 0.1</title>
-<sparkle:version>2.1.0.3</sparkle:version>
-<sparkle:releaseNotesLink>https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.1.html</sparkle:releaseNotesLink>
-<sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
-<pubDate>Thu, 29 Oct 2026 09:08:23 +0000</pubDate>
-<enclosure url="https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.1/NJE_Alpha_0.1_Setup.exe" length="9274285" type="application/octet-stream" sparkle:version="2.1.0.3" sparkle:shortVersionString="Alpha 0.1" sparkle:edSignature="1v1+Ow1WkeNuiUGAvt9r87z95tIqA2ITdiGZtx+sPhuNL++ntA/OBW2QHYDnP/9bXBPSfF5FYXWhH77xWXjZDw==" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART" />
-</item>
-</channel>
+  <channel>
+    <title>NJE Alpha updates</title>
+    <link>https://nil0s.github.io/NJE-Releases/</link>
+    <description>Signed NJE Alpha releases</description>
+    <language>en</language>
+    <item>
+      <title>NJE Alpha 0.2</title>
+      <sparkle:version>2.4.0.7</sparkle:version>
+      <sparkle:releaseNotesLink>https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.2.html</sparkle:releaseNotesLink>
+      <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 21 Dec 2026 17:35:41 +0000</pubDate>
+      <enclosure url="https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.2/NJE_Alpha_0.2_Setup.exe" length="10458910" type="application/octet-stream" sparkle:version="2.4.0.7" sparkle:shortVersionString="Alpha 0.2" sparkle:edSignature="1NM0pavHvE9i6p+SZ2Z+I7oaf6jTIPYkN4UX5rljZGP4gqDMYLcDYhvi4UnHrup0b32Aw0YT0pdfhjQrHZ53BQ==" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART" />
+    </item>
+  </channel>
 </rss>
