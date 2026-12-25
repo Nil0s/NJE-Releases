@@ -6,6 +6,14 @@
     <description>Signed NJE Alpha releases</description>
     <language>en</language>
     <item>
+      <title>NJE Alpha 0.4</title>
+      <sparkle:version>2.20.0.18</sparkle:version>
+      <sparkle:releaseNotesLink>https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.4.html</sparkle:releaseNotesLink>
+      <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 25 Dec 2026 12:28:59 +0000</pubDate>
+      <enclosure url="https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.4/NJE_Alpha_0.4_Setup.exe" length="12480117" type="application/octet-stream" sparkle:version="2.20.0.18" sparkle:shortVersionString="Alpha 0.4" sparkle:edSignature="uKLnR2b7qYOA99aUetPeK/yN2ciOMQQUrX02vcnw4fE8nZcuN6173hUp3b+tlNfVM5d9Pndl95Uf//FgKJKeBg==" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART" />
+    </item>
+    <item>
       <title>NJE Alpha 0.3</title>
       <sparkle:version>2.12.0.8</sparkle:version>
       <sparkle:releaseNotesLink>https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.3.html</sparkle:releaseNotesLink>

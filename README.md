@@ -3,7 +3,7 @@
   <h1>NJE — NoJobEngine</h1>
   <p><strong>A native C++ engine for building, training and inspecting game AI.</strong></p>
   <p>
-    <img alt="Stage: Public Alpha" src="https://img.shields.io/badge/stage-Alpha_0.3-60a5fa?style=flat-square">
+    <img alt="Stage: Public Alpha" src="https://img.shields.io/badge/stage-Alpha_0.4-60a5fa?style=flat-square">
     <img alt="Platform: Windows x64" src="https://img.shields.io/badge/platform-Windows_x64-38bdf8?style=flat-square">
     <img alt="Language: C++20" src="https://img.shields.io/badge/C%2B%2B-20-a78bfa?style=flat-square">
   </p>
@@ -24,20 +24,29 @@ scene runs.
 | **Learning evaluation** | Held-out scenarios, comparison with random actions and CSV reports |
 | **AI Debugger** | Observations, selected actions, Q-values and neural activations |
 | **Navigation and behavior** | NavMesh navigation, visual Behavior Trees and agent Blackboards |
-| **Live examples** | 19 scenes including infiltration, tactical combat and sector battles |
+| **Live examples** | 34 scenes including Survival Arena, Relay Workshop and Beacon Run |
 
-## What's new in Alpha 0.3
+## What's new in Alpha 0.4
 
-Engine **v2.12** adds animated humanoids, hybrid AI, squad coordination and a Visual AI Editor for inspecting decisions during Play. Project scripts define combat and scoring. Watch Nova respond to an alarm, coordinate a squad and explore a 5v5 firefight. In the sector battle, adjust the population to simulate up to 500 humanoids.
+Engine **v2.20** ships with 34 examples. In Beacon Run, the scout reports a station failure. The captain changes the plan, reserves a backup station and brings the energy cell home through a moving crowd.
 
-[Watch the demo](https://nil0s.github.io/#nojobengine-alpha-03) · [Release notes and SHA-256](https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.3.html) · [Previous release](https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.2)
+- V2.13 and V2.13.1 — GOAP and plan caching for 500 agents in Survival Arena
+- V2.14 — Episodic memory and shared observations
+- V2.15 — Smart Objects with exclusive reservations
+- V2.16 and V2.16.1 — Steering, flocking and a 5,000-boid swarm
+- V2.17 — Formations, narrow passages and two-way pedestrian traffic
+- V2.18 — Animation state machines, blend trees and impact events
+- V2.19 — Advanced Visual AI Editor with plan forecasts and decision history
+- V2.20 — Beacon Run combines planning, memory, interaction and movement
 
-## Install and try Alpha 0.3
+[Watch the demo](https://nil0s.github.io/#nojobengine-alpha-04) · [Release notes and SHA-256](https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.4.html) · [Previous release](https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.3)
 
-1. Download the [Windows installer](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.3/NJE_Alpha_0.3_Setup.exe) or extract the [portable ZIP](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.3/NJE_Alpha_0.3_Windows_x64.zip) and run NJE.exe.
-2. Open **Examples → Squad AI - Interception** and **AI → Visual AI Editor**.
-3. Select Nova and press **Play** with the Scout profile. Stop, switch to Sentinel and compare how she reacts to the alarm.
-4. Try **Tactical Combat - 5 vs 5** or **AI Director - Sector Battle**.
+## Install and try Alpha 0.4
+
+1. Download the [Windows installer](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.4/NJE_Alpha_0.4_Setup.exe) or extract the [portable ZIP](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.4/NJE_Alpha_0.4_Windows_x64.zip) and run NJE.exe.
+2. Open **Examples → Integrated AI - Beacon Run** and press **Play**.
+3. Inspect the captain in **AI → Advanced Visual AI Editor**.
+4. Stop Play, disable **AutoFault** on Mission Control and press **Play** again. Focus the viewport and press **E** on the way to the main station.
 
 > **Requirements:** Windows 10/11 x64 and a graphics driver supporting OpenGL 4.6.
 > Running the supplied examples does not require Visual Studio, CMake or Python.
